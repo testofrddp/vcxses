@@ -1,0 +1,13 @@
+{
+  "username": "runneradmin",
+  "connectionString": "100.124.32.41:3389",
+  "host": "100.124.32.41",
+  "method": "vpn-direct",
+  "provider": "tailscale",
+  "timestamp": "2025-11-01 10:26:23 UTC",
+  "status": "ready",
+  "tunnelUrl": "100.124.32.41:3389",
+  "port": "3389",
+  "tailscaleIP": "100.124.32.41",
+  "password": "P@ssw0rd!"
+}
